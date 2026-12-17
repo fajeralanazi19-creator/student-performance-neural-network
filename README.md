@@ -12,6 +12,7 @@ This project builds and evaluates a binary classification model using an Artific
   - `ReadingScore`: Reading comprehension assessment score (continuous/numeric).
   - `WritingScore`: Writing and composition assessment score (continuous/numeric).
   - `StudyHours`: Study time dedicated to course material (numeric/discrete).
+    - **Data Source:**  ([Google Drive Folder](https://drive.google.com/drive/folders/1qUOQMhppetWpI-5p3EQW_PADyKZ8Mv4S?usp=sharing))
 - **Target Variable:**
   - `Pass`: Binary indicator (`1` = Pass, `0` = Fail).
 
